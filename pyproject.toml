@@ -20,7 +20,7 @@ classifiers = [
     "Intended Audience :: Developers",
     "License :: OSI Approved :: MIT License",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.10",
 ]
 dependencies = [
     "anyio",
@@ -57,3 +57,9 @@ dev-dependencies = [
     "ruff>=0.6.9",
     "trio>=0.26.2",
 ]
+
+[tool.uv.workspace]
+members = ["examples/servers/*"]
+
+[tool.uv.sources]
+mcp = { workspace = true }
